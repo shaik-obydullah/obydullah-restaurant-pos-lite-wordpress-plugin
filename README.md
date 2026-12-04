@@ -1,11 +1,15 @@
 # Obydullah Restaurant POS Lite
 
-[![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-blue?logo=wordpress)](https://wordpress.org/)
-[![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?logo=php)](https://www.php.net/)
-[![License](https://img.shields.io/badge/License-GPLv2%2F3-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-[![Version](https://img.shields.io/badge/version-1.0.5-orange.svg)](https://wordpress.org/plugins/obydullah-restaurant-pos-lite/)
+[![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-restaurant-pos-lite/)
+![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
+![License](https://img.shields.io/badge/License-GPLv2-orange)
+![Version](https://img.shields.io/badge/Version-1.0.5-informational)
 
 A complete restaurant Point of Sale (POS) plugin for WordPress with inventory, order management, and sales tracking for food businesses.
+
+- **Version:** 1.0.5
+- **Requires:** WordPress 6.5+, PHP 8.0+
 
 ---
 
@@ -127,15 +131,6 @@ Watch the full tutorial and demo: [Video Tutorial](https://youtu.be/FlJ_RkWfsl0)
 - Pizza shops and takeaways
 - Any food service business
 - Small to medium-sized food establishments
-
----
-
-## Requirements
-
-- WordPress 5.0 or higher
-- PHP 7.4 or higher (recommended PHP 8.0+)
-- MySQL 5.6 or higher / MariaDB 10.0 or higher
-- WordPress Administrator access for setup
 
 ---
 

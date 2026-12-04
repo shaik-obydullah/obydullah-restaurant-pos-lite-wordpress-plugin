@@ -1,14 +1,15 @@
 <?php
 /**
  * Plugin Name: Obydullah Restaurant POS Lite
- * Plugin URI: https://obydullah.com/project/wordpress-restaurant-pos-lite-plugin
  * Description: A free plugin to manage restaurant orders, menu, and sales directly from your WordPress dashboard.
  * Version: 1.0.5
  * Author: Shaik Obydullah
  * Author URI: https://obydullah.com
- * License: GPLv2 or later
- * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: obydullah-restaurant-pos-lite
+ * Requires at least: 6.5
+ * Requires PHP: 8.0
+ * License: GPL v2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 
 if (!defined('ABSPATH')) {
